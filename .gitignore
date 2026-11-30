@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.DS_Store
+__MACOSX/
+*.idx
+*.pk
+users.json
+registered_users.json
+users.txt
+leaderboard.json
+crpt
+*.pem
+*.key
+.env
